@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OptimalLoop — One task off your plate, every week · horeca Limburg</title>
-<meta name="description" content="Pick the task that costs you the most time each week — shift swaps, group requests or the phone during service. Sharif comes by one afternoon and sets it up so it runs by itself. First month free, then €149 a month excl. VAT, only if it saves you two hours a week.">
+<meta name="description" content="Pick the task that costs you the most time each week — shift swaps, group requests or the phone during service. Sharif comes by one afternoon and sets it up so it runs by itself. €149 a month excl. VAT, paid at signing, with your money back after 30 days if it did not save you two hours a week. Setup is free for the next three venues.">
 <script src="i18n.js"></script>
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,6 +38,12 @@
 .chips .s{left:50%;bottom:-16px;transform:translateX(-50%)} .chips .w{left:-36px;top:50%;transform:translateY(-50%)}
 .visit{position:absolute;right:4px;bottom:26px;background:var(--navy);border:2px solid var(--teal);border-radius:16px;padding:10px 14px;transform:rotate(3deg)}
 .visit strong{display:block;font-family:Manrope,sans-serif;font-size:18px;color:var(--white)} .visit span{font-size:12px;color:var(--muted);font-weight:600}
+
+/* ---------- Setup-offer banner (count kept by hand) ---------- */
+.offer-bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--white);background:rgba(100,255,218,.10);border-top:1px solid rgba(100,255,218,.45);border-bottom:1px solid rgba(100,255,218,.45);padding:12px 20px;font-size:15px;font-weight:600}
+.offer-bar:hover{color:var(--white);background:rgba(100,255,218,.16)}
+.offer-bar b{color:var(--teal);font-weight:800}
+.offer-bar .spots{background:var(--teal);color:var(--navy);border-radius:999px;padding:3px 11px;font-size:13px;font-weight:800;white-space:nowrap}
 
 /* ---------- Outcome band ---------- */
 .band{background:var(--teal);transform:rotate(-1.5deg);margin:0 -40px;padding:18px 0;overflow:hidden;white-space:nowrap}
@@ -84,9 +90,11 @@
 .price{display:flex;flex-wrap:wrap;gap:32px;align-items:center;background:var(--navy-2);border:2px solid var(--teal);border-radius:32px;padding:40px}
 .price > div{flex:1 1 min(380px,100%);min-width:0}
 .price .amt{font:800 clamp(56px,7vw,96px)/1 Manrope,sans-serif;color:var(--white);letter-spacing:-.03em}
-.price .amt small{font:800 20px Manrope,sans-serif;color:var(--muted)}
+.price .amt small{font:800 20px Manrope,sans-serif;color:var(--muted);letter-spacing:0;white-space:nowrap}
 .price ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
 .price li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#E6F1FF}
+.price .incl{margin:0 0 16px;font-size:20px}
+.price li b{color:var(--teal)}
 .price li::before{content:"✓";flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--teal);color:var(--navy);font-weight:800;font-size:12px;display:inline-flex;align-items:center;justify-content:center;margin-top:2px}
 
 /* ---------- Numbers ---------- */
@@ -113,7 +121,7 @@
 .trust .card{background:var(--navy)}
 .trust .card h3{font-size:20px}
 
-@media (max-width:640px){.chips{display:none}.band div{font-size:18px;gap:24px}.price{padding:28px}}
+@media (max-width:640px){.chips{display:none}.band div{font-size:18px;gap:24px}.price{padding:28px}.price .amt small{display:block;margin-top:10px}}
 </style>
 </head>
 <body>
@@ -134,6 +142,13 @@
 </header>
 
 <main>
+  <!-- SETUP OFFER: hand-maintained. When a venue signs, change the spots line (3/2/1 spots left; NL keys exist for each). At 0, remove this banner and the "Free for the next three venues." line in the price block. -->
+  <a class="offer-bar" href="#deal">
+    <span><b>The next three venues get the setup free.</b></span>
+    <span>Normally €350 excl. VAT.</span>
+    <span class="spots">3 spots left</span>
+  </a>
+
   <!-- HERO -->
   <section class="wrap hero">
     <div class="hero-copy">
@@ -169,7 +184,7 @@
   </section>
 
   <div class="band" aria-hidden="true"><div>
-    <span>One task less ✦</span><span>Two hours a week back ✦</span><span>You only approve ✦</span><span>Nothing to link ✦</span><span>Stop any month ✦</span>
+    <span>One task less ✦</span><span>Two hours a week back ✦</span><span>You only approve ✦</span><span>Nothing to link ✦</span><span>30 days money back ✦</span>
   </div></div>
 
   <!-- THE THREE TASKS -->
@@ -232,25 +247,25 @@
       <div><b>01</b><h3>The question</h3><p>What costs you the most time every week, besides the work on the floor? That task goes first.</p></div>
       <div><b>02</b><h3>One afternoon on site</h3><p>I come by, look along with you and set it up on the spot, beside what you already use. Nothing to link, nothing to migrate.</p></div>
       <div><b>03</b><h3>It runs by itself</h3><p>From then on the task handles itself. You see a proposal and approve it. That’s your whole part.</p></div>
-      <div><b>04</b><h3>After a month, you judge</h3><p>Did it save you two hours a week? Then we continue. If not, you stop, and it costs you nothing.</p></div>
+      <div><b>04</b><h3>After 30 days, you judge</h3><p>Did it save you two hours a week? Then we carry on. If not, you get your money back.</p></div>
     </div>
   </section>
 
   <!-- PRICE -->
-  <section class="wrap" style="padding-top:60px;padding-bottom:40px">
+  <section class="wrap" id="deal" style="padding-top:60px;padding-bottom:40px">
     <div class="price">
       <div>
         <span class="eyebrow">The deal</span>
         <div class="amt" style="margin:12px 0 6px">€149 <small>/ month excl. VAT</small></div>
-        <p style="margin:0;font-size:17px;line-height:1.6;color:var(--muted)">For one task, fully taken off your hands. Only if it demonstrably saves you two hours a week.</p>
+        <p style="margin:0;font-size:17px;line-height:1.6;color:var(--muted)">For one task, fully taken off your hands. You pay when you sign. If it has not saved you two hours a week after 30 days, you get your money back.</p>
       </div>
       <div>
+        <h3 class="incl">What you get</h3>
         <ul>
-          <li>No setup fee</li>
-          <li>First month free</li>
-          <li>Then €149 a month excl. VAT — only if it saves you two hours a week, otherwise you stop at no cost</li>
-          <li>Cancel any month</li>
-          <li>I come by in person, anywhere in Limburg</li>
+          <li>A free intro call</li>
+          <li><span>Setup: together we write down how much time the task costs you now, and I set it up for you. <span class="setup-price">Normally €350 one-off, excl. VAT.</span> <b class="setup-free">Free for the next three venues.</b></span></li>
+          <li>A call every month, included</li>
+          <li>30 days money back</li>
         </ul>
         <a class="btn-book" style="display:inline-block;margin-top:26px" href="https://cal.com/sharif-6p34nh/secret" target="_blank" rel="noopener">Plan a quarter of an hour, outside service</a>
       </div>
