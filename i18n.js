@@ -661,7 +661,27 @@
         'A quarter of an hour, outside service · at your place or by phone · you leave knowing which task goes first': 'Een kwartier, buiten de service · bij jou in de zaak of aan de telefoon · daarna weet je welke klus als eerste gaat',
         'Plan a quarter of an hour →': 'Plan een kwartier →',
         'Plan a quarter of an hour outside service, or send a message. OptimalLoop takes one weekly task off the hands of restaurant and café owners in Limburg. Sharif comes by in person.': 'Plan een kwartier buiten de service, of stuur een bericht. OptimalLoop neemt eigenaren van restaurants en cafés in Limburg elke week één klus uit handen. Sharif komt gewoon langs.',
-        'No problem. Leave your details and I’ll get back to you. Or plan a quarter of an hour straight away: outside service, at your place or by phone.': 'Geen probleem. Laat je gegevens achter en ik kom bij je terug. Of plan meteen een kwartier: buiten de service, bij jou in de zaak of aan de telefoon.'
+        'No problem. Leave your details and I’ll get back to you. Or plan a quarter of an hour straight away: outside service, at your place or by phone.': 'Geen probleem. Laat je gegevens achter en ik kom bij je terug. Of plan meteen een kwartier: buiten de service, bij jou in de zaak of aan de telefoon.',
+
+        // Setup offer + 18 Nov terms (2026-12-11)
+        'Pick the task that costs you the most time each week — shift swaps, group requests or the phone during service. Sharif comes by one afternoon and sets it up so it runs by itself. €149 a month excl. VAT, paid at signing, with your money back after 30 days if it did not save you two hours a week. Setup is free for the next three venues.': 'Kies de klus die jou elke week de meeste tijd kost: diensten ruilen, groepsaanvragen of de telefoon tijdens de service. Sharif komt een middag langs en zet het zo op dat het vanzelf loopt. € 149 per maand excl. btw, betaald bij het tekenen, en je geld terug na 30 dagen als het je geen twee uur per week scheelde. De opstart is gratis voor de volgende drie zaken.',
+        'The next three venues get the setup free.': 'De volgende drie zaken krijgen de opstart gratis.',
+        'Normally €350 excl. VAT.': 'Normaal € 350 excl. btw.',
+        '3 spots left': 'Nog 3 plekken',
+        '2 spots left': 'Nog 2 plekken',
+        '1 spot left': 'Nog 1 plek',
+        '30 days money back ✦': '30 dagen geld terug ✦',
+        'After 30 days, you judge': 'Na 30 dagen oordeel jij',
+        'Did it save you two hours a week? Then we carry on. If not, you get your money back.': 'Scheelde het je twee uur per week? Dan gaan we door. Zo niet, dan krijg je je geld terug.',
+        'For one task, fully taken off your hands. You pay when you sign. If it has not saved you two hours a week after 30 days, you get your money back.': 'Voor één klus, helemaal uit handen. Je betaalt bij het tekenen. Scheelt het je na 30 dagen geen twee uur per week, dan krijg je je geld terug.',
+        'What you get': 'Wat je krijgt',
+        'A free intro call': 'Gratis kennismakingsgesprek',
+        'Setup: together we write down how much time the task costs you now, and I set it up for you.': 'Opstart: we schrijven samen op hoeveel tijd de klus je nu kost, en ik zet hem voor je op.',
+        'Normally €350 one-off, excl. VAT.': 'Normaal € 350 eenmalig, excl. btw.',
+        'Free for the next three venues.': 'Gratis voor de volgende drie zaken.',
+        'A call every month, included': 'Elke maand een belafspraak, inbegrepen',
+        '30 days money back': '30 dagen geld terug',
+        'The main offer: you pick the task that costs you the most time each week — shift swaps, group requests or the phone during service — and I take it off your hands. €149 a month excl. VAT, paid at signing, with your money back after 30 days if it did not save you two hours a week. Setup is free for the next three venues.': 'Het hoofdaanbod: jij kiest de klus die je elke week de meeste tijd kost, zoals diensten ruilen, groepsaanvragen of de telefoon tijdens de service, en ik neem hem uit handen. € 149 per maand excl. btw, betaald bij het tekenen, en je geld terug na 30 dagen als het je geen twee uur per week scheelde. De opstart is gratis voor de volgende drie zaken.'
     };
 
     var current = 'en';
